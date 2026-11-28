@@ -2,32 +2,36 @@
 
 # script-writing
 
-A free skill for Claude Code and Codex. A method for writing serialized series, short dramas and AI-generated films: series bible plus cross-episode ledger, per-episode scripts, spoken-language dialogue, pacing for roughly 8-minute episodes, and a pre-writing and post-writing self-check list. Use before writing or revising any script, outline or dialogue.
+A free skill for **any AI agent that can use your computer** (Claude Code, Codex, Antigravity, Doubao Desktop Work Mode, etc.). A method for writing serialized series, short dramas and AI-generated films: series bible plus cross-episode ledger, per-episode scripts, spoken-language dialogue, pacing for roughly 8-minute episodes, and a pre-writing and post-writing self-check list. Use before writing or revising any script, outline or dialogue.
 
-It is plain text. There are no scripts to run and nothing is sent anywhere.
+It is plain text. There are no hidden scripts to execute and nothing is sent anywhere.
 
-## Example output
+## Install in 10 seconds (no GitHub skills needed)
 
-To be added with the video for this skill.
+You do **not** need to know Git or command lines. Open any AI agent you already use and send this one sentence:
 
-## Video
+> `Please download the script-writing skill from https://github.com/YangGao2023/script-writing-skill and install the script-writing folder into your active skills directory (such as ~/.claude/skills, ~/.codex/skills, or ~/.gemini/config/skills), then tell me when you are ready.`
 
-Coming soon.
-
-## Install
+<details>
+<summary>Option 2: Manual install (for developers)</summary>
 
 Claude Code:
-
-```
+```bash
 git clone https://github.com/YangGao2023/script-writing-skill
 cp -r script-writing-skill/script-writing ~/.claude/skills/
 ```
 
-Codex: copy the same folder into `~/.codex/skills/`. On Windows, copy it into the `.claude\skills` or `.codex\skills` folder in your user directory. Start a new agent session, then ask for the task in plain words.
+Codex: copy the same folder into `~/.codex/skills/`. On Windows, copy it into `.claude\skills` or `.codex\skills` in your user directory, then start a new session.
+
+</details>
+
+## Example output & video
+
+Coming soon.
 
 ## More skills
 
-This skill is one of a full set for making videos with AI: script, shot prompts, acting, editing, covers, publishing and review. See [ai-video-skills](https://github.com/YangGao2023/ai-video-skills).
+This skill is one of a full set for making videos with AI: breaking down viral hits into your own skills, tech explainers, scripts, shot prompts, acting, editing, covers, publishing and review. See [ai-video-skills](https://github.com/YangGao2023/ai-video-skills).
 
 ## Run this skill from your phone: YAAH
 
